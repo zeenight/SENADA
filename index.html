@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Senada landing page</title>
-<meta name="claude:search" content="Landing page untuk Senada, platform review dan pencocokan base makeup lintas merek untuk mahasiswi. Halaman ringkas dengan hero bergambar kuas makeup berpita, masalah salah beli makeup, tiga langkah cara kerja, empat contoh produk, contoh review berkonteks, FAQ, dan form pendaftaran uji coba. Bernuansa plum dan krem dengan judul serif.">
+<meta name="claude:search" content="Landing page untuk Senada, platform review dan pencocokan base makeup lintas merek untuk mahasiswi. Halaman ringkas dengan hero bergambar kuas makeup berpita, masalah salah beli makeup, tiga langkah cara kerja, dua contoh produk dari prototype, contoh review berkonteks, FAQ, dan form pendaftaran uji coba. Bernuansa plum dan krem dengan judul serif.">
 <meta name="description" content="Senada membantu mahasiswi memilih base makeup lintas merek lewat review dari pemakai dengan kulit serupa: tipe kulit, lama pakai, cuaca, sampai oksidasi. Nilai kualitas dan kecocokan sebelum checkout.">
 <meta name="theme-color" content="#782F48">
 <meta property="og:type" content="website">
@@ -163,24 +163,48 @@ p{margin:0}a{color:inherit}
 </section>
 
 <style>
-.sw4{display:inline-block;width:.62em;height:.62em;border-radius:50%;vertical-align:.04em;margin-left:.1em;box-shadow:inset 0 -3px 0 rgba(0,0,0,.1)}
-.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
-.pc{display:flex;flex-direction:column;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 14px 18px;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+.pc{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
 .pc:hover{border-color:var(--plum);transform:translateY(-2px)}
 .pc:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
-.pc .top{height:140px;border-radius:14px;background:var(--blush);display:grid;place-items:center}
-.pc .top svg{height:110px;width:auto}
-.pc .shade{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--sand);color:var(--ink);margin-top:8px}
-.pc b{font-size:16.5px;display:block}
-.pc small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.pc img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:16px;display:block}
+.pc .br{font-size:13.5px;font-weight:700;color:var(--mute)}
+.pc b{display:block;font:600 24px/1.15 "Playfair Display",Georgia,serif;margin:2px 0 10px}
+.pc .tags{display:flex;flex-wrap:wrap;gap:6px}
+.pc .tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--sand);color:var(--ink)}
+.pc .rc{margin-top:12px;font-size:14.5px;color:var(--mute)}
+.pc .rc strong{color:var(--ok)}
+.pc .go{display:inline-block;margin-top:12px;font-weight:700;color:var(--plum);font-size:15px}
 .pr .note{font-size:13px;color:var(--mute);margin-top:14px}
-@media(max-width:860px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.pc{grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:start}.pc b{font-size:20px}.pc .tags span{font-size:12.5px}}
 </style>
 <section class="band pr" id="produk">
   <div class="wrap">
-    <h2 class="sec-h" style="max-width:24ch">Satu kulit, <em>empat</em> nama shade.</h2>
-    <p class="lead" style="margin-top:12px">Untuk kulit medium warm, shade yang setara bisa bernama 22W, W2, 120, atau Medium. Senada mencocokkannya lewat review pemakai.</p>
-    <div class="grid4" id="grid4"></div>
+    <h2 class="sec-h" style="max-width:22ch">Dua cushion, dinilai oleh kulit <em>seperti kulitmu</em>.</h2>
+    <div class="grid2">
+      <a class="pc" href="https://www.figma.com/proto/yPETgNRKI7qvjfi2F4WHp4">
+        <img src="rona.webp" width="280" height="280" alt="Demi Matte Cushion dari Rona Studio, compact plum terbuka dengan puff" loading="lazy">
+        <div>
+          <span class="br">Rona Studio</span>
+          <b>Demi Matte Cushion</b>
+          <div class="tags"><span>Shade 22W Warm Beige</span><span>Demi-matte</span><span>15 g</span></div>
+          <p class="rc"><strong>14 review</strong> dari pemakai kulit berminyak</p>
+          <span class="go">Lihat review</span>
+        </div>
+      </a>
+      <a class="pc" href="https://www.figma.com/proto/yPETgNRKI7qvjfi2F4WHp4">
+        <img src="rupa.webp" width="280" height="280" alt="Second Skin Cushion dari Rupa Lab, compact krem terbuka" loading="lazy">
+        <div>
+          <span class="br">Rupa Lab</span>
+          <b>Second Skin Cushion</b>
+          <div class="tags"><span>Shade 23N Sand</span><span>Satin</span><span>15 g</span></div>
+          <p class="rc"><strong>6 review</strong> dari pemakai kulit berminyak</p>
+          <span class="go">Lihat review</span>
+        </div>
+      </a>
+    </div>
+    <p class="note">Produk dan merek dari prototype Senada, bukan produk yang dijual.</p>
   </div>
 </section>
 
@@ -343,21 +367,6 @@ footer .logo b{color:#f0b9cc;font-size:30px}
     ['Kenapa tidak ada skor persen?','Angka persen terlihat pasti padahal tidak. Kami tampilkan alasannya.'],
     ['Bagaimana dengan review endorse?','Tetap tampil dengan label, tapi tidak masuk rekomendasi.']
   ];
-
-  const SK='#d6a27c';
-  const ART={
-    cushion:`<svg viewBox="0 0 120 110" aria-hidden="true"><ellipse cx="60" cy="88" rx="46" ry="10" fill="#000" opacity=".06"/><rect x="14" y="40" width="92" height="44" rx="22" fill="#2b1820"/><ellipse cx="60" cy="56" rx="38" ry="14" fill="${SK}"/><ellipse cx="60" cy="56" rx="38" ry="14" fill="none" stroke="#fff" stroke-width="5"/><ellipse cx="50" cy="51" rx="12" ry="3.5" fill="#fff" opacity=".3"/></svg>`,
-    foundation:`<svg viewBox="0 0 120 110" aria-hidden="true"><ellipse cx="60" cy="102" rx="26" ry="5" fill="#000" opacity=".06"/><rect x="52" y="6" width="16" height="10" rx="3" fill="#2b1820"/><rect x="48" y="16" width="24" height="14" rx="4" fill="#2b1820"/><rect x="34" y="30" width="52" height="70" rx="12" fill="${SK}"/><rect x="40" y="36" width="8" height="56" rx="4" fill="#fff" opacity=".28"/></svg>`,
-    tint:`<svg viewBox="0 0 120 110" aria-hidden="true"><ellipse cx="60" cy="104" rx="22" ry="4" fill="#000" opacity=".06"/><path d="M38 8h44l-6 74H44z" fill="${SK}"/><rect x="42" y="82" width="36" height="20" rx="5" fill="#2b1820"/><rect x="44" y="12" width="7" height="60" rx="3.5" fill="#fff" opacity=".28"/></svg>`,
-    concealer:`<svg viewBox="0 0 120 110" aria-hidden="true"><ellipse cx="60" cy="104" rx="16" ry="4" fill="#000" opacity=".06"/><rect x="48" y="4" width="24" height="38" rx="8" fill="#2b1820"/><rect x="48" y="42" width="24" height="60" rx="6" fill="${SK}"/><rect x="52" y="46" width="5" height="50" rx="2.5" fill="#fff" opacity=".28"/></svg>`
-  };
-  const P=[
-    {n:'Demi Matte Cushion',b:'Rona Studio',a:'cushion',sh:'22W',r:48},
-    {n:'Daywear Foundation',b:'Kira Beauty',a:'foundation',sh:'120',r:35},
-    {n:'Soft Blur Skin Tint',b:'Lumi Lab',a:'tint',sh:'W2',r:29},
-    {n:'Cover Stick Concealer',b:'Aruna',a:'concealer',sh:'Medium',r:26}
-  ];
-  document.getElementById('grid4').innerHTML=P.map(x=>`<a class="pc" href="https://www.figma.com/proto/yPETgNRKI7qvjfi2F4WHp4"><div class="top">${ART[x.a]}</div><div><b>${x.n}</b><small>${x.b}, ${x.r} review</small><span class="shade">Shade ${x.sh}</span></div></a>`).join('');
 
   const fab=document.getElementById('fab'),gab=document.getElementById('gabung');
   let formSeen=false;
