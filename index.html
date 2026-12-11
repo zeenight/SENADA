@@ -56,7 +56,7 @@ p{margin:0}a{color:inherit}
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Senada, ke atas"><b aria-hidden="true">s.</b></a>
     <nav class="links" aria-label="Bagian halaman">
-      <a href="#cara">Cara kerja</a><a href="#produk">Produk</a><a href="#review">Review</a><a href="#faq">FAQ</a>
+      <a href="#cara">Cara kerja</a><a href="#review">Review</a>
     </nav>
     <a class="btn solid" href="#gabung">Gabung uji coba</a>
   </div>
@@ -109,7 +109,7 @@ p{margin:0}a{color:inherit}
       <h2 class="sec-h" style="font-size:clamp(34px,4.6vw,54px);max-width:14ch">Buat kamu yang pernah <em style="white-space:nowrap">salah beli</em> makeup.</h2>
     </div>
     <div>
-      <p class="pq">Apa masalahmu?</p>
+      <p class="pq">Apa masalahmu...</p>
       <div class="pains">
         <div class="pain"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="var(--blush)"/><rect x="11" y="14" width="18" height="15" rx="3" fill="none" stroke="var(--plum)" stroke-width="2.2"/><path d="M15 14v-1.5a5 5 0 0 1 10 0V14" fill="none" stroke="var(--plum)" stroke-width="2.2"/></svg><b>Gak bisa nyoba kalau beli online?</b></div>
         <div class="pain"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="var(--blush)"/><path d="M11 13h18a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-9l-5 4v-4h-4a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3z" fill="none" stroke="var(--plum)" stroke-width="2.2" stroke-linejoin="round"/><path d="M17 20h6" stroke="var(--plum)" stroke-width="2.2" stroke-linecap="round"/></svg><b>Review kadang beda sama realita?</b></div>
@@ -119,219 +119,82 @@ p{margin:0}a{color:inherit}
   </div>
 </section>
 <style>
-.dk{background:#2b1820;color:#FFFAF7}
-.dk .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.dk{background:#2b1820;color:#FFFAF7;text-align:center}
+.dk .sec-h{margin-inline:auto;max-width:24ch}
 .dk h2,.dk h2 em{color:#FFFAF7}.dk h2 em{color:#f0b9cc}
-.dk .lnk{display:inline-block;margin-top:22px;color:#FFFAF7;font-weight:700;text-underline-offset:4px}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.step{background:#FFFAF7;color:#311D27;border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:8px}
-.step svg{width:100%;height:120px;border-radius:12px;background:#FAF0F2}
-.step h3{font-size:20px}
-.step p{color:#705760;font-size:15px;flex:1}
-.step a{display:flex;align-items:center;justify-content:center;min-height:44px;border-top:1px solid #E9DAD6;margin:4px -16px -16px;color:#782F48;font-weight:700;text-decoration:none;font-size:15px}
-.step a:hover{background:#FAF0F2;border-radius:0 0 20px 20px}
-@media(max-width:900px){.dk .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px);margin:clamp(36px,5vw,56px) 0 0;padding:0;list-style:none}
+.step{display:flex;flex-direction:column;align-items:center;gap:10px}
+.step .num{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:19px;color:#2b1820;margin-bottom:6px}
+.step:nth-child(1) .num{background:#f0b9cc}
+.step:nth-child(2) .num{background:#F3EAE3}
+.step:nth-child(3) .num{background:#e8c09f}
+.step h3{font-family:"DM Sans",Arial,sans-serif;font-weight:700;font-size:21px;line-height:1.2;color:#FFFAF7}
+.step p{color:rgba(255,250,247,.78);font-size:15.5px;max-width:26ch}
+@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr);gap:32px}}
 </style>
 <section class="band dk" id="cara">
   <div class="wrap">
-    <div>
-      <h2 class="sec-h">Tiga langkah, <em>tanpa</em> menebak.</h2>
-      <a class="lnk" href="https://www.figma.com/proto/yPETgNRKI7qvjfi2F4WHp4">Coba semua di prototype</a>
-    </div>
-    <div class="steps">
-      <article class="step">
-        <svg viewBox="0 0 300 120" aria-hidden="true"><rect x="30" y="18" width="110" height="36" rx="18" fill="#782F48"/><text x="85" y="41" text-anchor="middle" fill="#fff" font-size="14" font-family="DM Sans" font-weight="700">Berminyak</text><rect x="150" y="18" width="110" height="36" rx="18" fill="#fff" stroke="#E9DAD6"/><text x="205" y="41" text-anchor="middle" fill="#705760" font-size="14" font-family="DM Sans">Kombinasi</text><rect x="30" y="66" width="230" height="36" rx="18" fill="#F3EAE3"/><text x="145" y="89" text-anchor="middle" fill="#705760" font-size="14" font-family="DM Sans">Belum tahu? Tidak apa-apa</text></svg>
+    <h2 class="sec-h">Tiga langkah, <em>tanpa</em> menebak.</h2>
+    <ol class="steps">
+      <li class="step">
+        <span class="num" aria-hidden="true">1</span>
         <h3>Isi profil kulit</h3>
         <p>Boleh jawab "belum tahu".</p>
-        <a href="https://www.figma.com/proto/yPETgNRKI7qvjfi2F4WHp4">Coba isi profil</a>
-      </article>
-      <article class="step">
-        <svg viewBox="0 0 300 120" aria-hidden="true"><rect x="24" y="12" width="252" height="96" rx="14" fill="#fff" stroke="#E9DAD6"/><circle cx="50" cy="36" r="12" fill="#d9a77f"/><rect x="70" y="28" width="120" height="8" rx="4" fill="#311D27" opacity=".75"/><rect x="70" y="42" width="80" height="6" rx="3" fill="#705760" opacity=".5"/><g id="dots"></g></svg>
-        <h3>Baca review berkonteks</h3>
-        <p>Dari pemakai dengan kulit serupa.</p>
-        <a href="#produk">Lihat contoh</a>
-      </article>
-      <article class="step">
-        <svg viewBox="0 0 300 120" aria-hidden="true"><rect x="24" y="12" width="118" height="96" rx="14" fill="#fff" stroke="#782F48" stroke-width="2"/><rect x="158" y="12" width="118" height="96" rx="14" fill="#fff" stroke="#E9DAD6"/><circle cx="83" cy="44" r="18" fill="#d9a77f"/><circle cx="217" cy="44" r="18" fill="#cf9c74"/><rect x="48" y="74" width="70" height="8" rx="4" fill="#782F48"/><rect x="182" y="74" width="70" height="8" rx="4" fill="#705760" opacity=".4"/><rect x="58" y="90" width="50" height="6" rx="3" fill="#705760" opacity=".4"/><rect x="192" y="90" width="50" height="6" rx="3" fill="#705760" opacity=".4"/></svg>
-        <h3>Bandingkan dan pilih</h3>
-        <p>Dengan alasan, tanpa skor persen.</p>
-        <a href="https://www.figma.com/proto/yPETgNRKI7qvjfi2F4WHp4">Coba bandingkan</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<style>
-.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
-.pc{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
-.pc:hover{border-color:var(--plum);transform:translateY(-2px)}
-.pc:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
-.pc img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:16px;display:block}
-.pc .br{font-size:13.5px;font-weight:700;color:var(--mute)}
-.pc b{display:block;font:600 24px/1.15 "Playfair Display",Georgia,serif;margin:2px 0 10px}
-.pc .tags{display:flex;flex-wrap:wrap;gap:6px}
-.pc .tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--sand);color:var(--ink)}
-.pc .rc{margin-top:12px;font-size:14.5px;color:var(--mute)}
-.pc .rc strong{color:var(--ok)}
-.pc .go{display:inline-block;margin-top:12px;font-weight:700;color:var(--plum);font-size:15px}
-.pr .note{font-size:13px;color:var(--mute);margin-top:14px}
-@media(max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.pc{grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:start}.pc b{font-size:20px}.pc .tags span{font-size:12.5px}}
-</style>
-<section class="band pr" id="produk">
-  <div class="wrap">
-    <h2 class="sec-h" style="max-width:22ch">Dua cushion, dinilai oleh kulit <em>seperti kulitmu</em>.</h2>
-    <div class="grid2">
-      <a class="pc" href="https://www.figma.com/proto/yPETgNRKI7qvjfi2F4WHp4">
-        <img src="rona.webp" width="280" height="280" alt="Demi Matte Cushion dari Rona Studio, compact plum terbuka dengan puff" loading="lazy">
-        <div>
-          <span class="br">Rona Studio</span>
-          <b>Demi Matte Cushion</b>
-          <div class="tags"><span>Shade 22W Warm Beige</span><span>Demi-matte</span><span>15 g</span></div>
-          <p class="rc"><strong>14 review</strong> dari pemakai kulit berminyak</p>
-          <span class="go">Lihat review</span>
-        </div>
-      </a>
-      <a class="pc" href="https://www.figma.com/proto/yPETgNRKI7qvjfi2F4WHp4">
-        <img src="rupa.webp" width="280" height="280" alt="Second Skin Cushion dari Rupa Lab, compact krem terbuka" loading="lazy">
-        <div>
-          <span class="br">Rupa Lab</span>
-          <b>Second Skin Cushion</b>
-          <div class="tags"><span>Shade 23N Sand</span><span>Satin</span><span>15 g</span></div>
-          <p class="rc"><strong>6 review</strong> dari pemakai kulit berminyak</p>
-          <span class="go">Lihat review</span>
-        </div>
-      </a>
-    </div>
-    <p class="note">Produk dan merek dari prototype Senada, bukan produk yang dijual.</p>
+      </li>
+      <li class="step">
+        <span class="num" aria-hidden="true">2</span>
+        <h3>Baca review autentik</h3>
+        <p>Dari pemakai lainnya.</p>
+      </li>
+      <li class="step">
+        <span class="num" aria-hidden="true">3</span>
+        <h3>Bandingkan dan pilih produk</h3>
+        <p>Temukan yang paling pas buat kulitmu.</p>
+      </li>
+    </ol>
   </div>
 </section>
 
 <style>
 .rv{background:var(--blush)}
-.pts{display:grid;gap:12px;margin-top:22px;padding:0;list-style:none}
+.pts{display:grid;gap:12px;margin:0;padding:0;list-style:none}
 .pts li{padding-left:28px;position:relative;font-weight:500}
 .pts li::before{content:"";position:absolute;left:4px;top:7px;width:9px;height:5px;border-left:2px solid var(--plum);border-bottom:2px solid var(--plum);transform:rotate(-45deg)}
-.note{font-size:13px;color:var(--mute);margin-top:12px}
-.rv .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
-.rcard{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 18px 40px -30px rgba(49,29,39,.5)}
-.rhead{display:flex;gap:12px;align-items:center}
-.av{width:44px;height:44px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-weight:700;color:var(--plum);flex:none}
-.rhead b{display:block}.rhead small{color:var(--mute)}
-.tag{margin-inline-start:auto;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--okbg);color:var(--ok);white-space:nowrap}
-.ctx{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
-.ctx span{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line)}
-.asp{display:grid;gap:9px;margin:6px 0 14px}
-.asp div{display:grid;grid-template-columns:7.5em minmax(0,1fr) 2.2em;gap:10px;align-items:center;font-size:14.5px}
-.meter{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
-.meter i{height:10px;border-radius:5px;background:var(--sand)}.meter i.on{background:var(--plumbg)}
-.asp em{font-style:normal;text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
-.rtext{font-size:15.5px}
-.photos{display:flex;gap:8px;margin-top:14px}
-.photos span{flex:1;height:70px;border-radius:12px;background:linear-gradient(135deg,#e7c3a5,#c98f6d)}
-.photos span+span{background:linear-gradient(135deg,#dfb796,#b98062)}
-.defs{display:grid;gap:14px;margin-top:22px}
-.defs div{border-top:1px solid var(--line);padding-top:12px}
-.defs b{display:block}.defs p{color:var(--mute);font-size:15.5px}
+.rv .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center}
 @media(max-width:860px){.rv .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band rv" id="review">
   <div class="wrap">
     <div>
       <h2 class="sec-h">Review yang menyebut <em>kulit</em> pemakainya.</h2>
-      <ul class="pts">
-        <li>Tipe kulit, lama pakai, dan cuaca di setiap review</li>
-        <li>Nilai ketahanan, coverage, oksidasi, dan creasing</li>
-        <li>Foto tanpa filter</li>
-        <li>Hanya produk yang dibeli sendiri masuk rekomendasi</li>
-      </ul>
+      <p class="lead" style="margin-top:14px">Kami mendorong review yang sesuai pengalaman asli orang.</p>
     </div>
-    <article class="rcard" aria-label="Contoh review berkonteks">
-      <div class="rhead"><span class="av">N</span><div><b>Reviewer, 21 tahun</b><small>Demi Matte Cushion, shade 22W</small></div><span class="tag">Beli sendiri</span></div>
-      <div class="ctx"><span>Kulit berminyak</span><span>Medium, warm</span><span>6 jam</span><span>Cuaca panas</span></div>
-      <div class="asp" id="asp"></div>
-      <p class="rtext">Masih rapi setelah kelas 6 jam. Warnanya tidak berubah.</p>
-      <div class="photos" aria-label="Dua foto pemakaian tanpa filter"><span></span><span></span></div>
-      <p class="note">Contoh review untuk ilustrasi.</p>
-    </article>
+    <ul class="pts">
+      <li>Tipe kulit, lama pakai, dan cuaca di setiap review</li>
+      <li>Nilai ketahanan, coverage, oksidasi, dan creasing</li>
+      <li>Foto tanpa filter</li>
+      <li>Produk endorsement ditandain</li>
+    </ul>
   </div>
 </section>
 <style>
-.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px)}
-details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;padding:18px 36px 18px 0;font-weight:700;font-size:17px;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";position:absolute;right:8px;top:24px;width:10px;height:10px;border-right:2px solid var(--plum);border-bottom:2px solid var(--plum);transform:rotate(45deg);transition:transform .2s}
-details[open] summary::after{transform:rotate(-135deg);top:28px}
-details p{padding:0 0 18px;color:var(--mute);max-width:62ch}
-@media(max-width:860px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band faq" id="faq">
-  <div class="wrap">
-    <div><h2 class="sec-h">Pertanyaan <em>umum</em>.</h2></div>
-    <div id="faqL"></div>
-  </div>
-</section>
-<style>
-.end{background:#2b1820;color:#FFFAF7}
-.end .lead{color:rgba(255,250,247,.8)}
+.end{background:#2b1820;color:#FFFAF7;text-align:center}
+.end .wrap{display:flex;flex-direction:column;align-items:center}
+.end .lead{color:rgba(255,250,247,.8);margin-top:14px}
 .end h2,.end h2 em{color:#FFFAF7}.end h2 em{color:#f0b9cc}
-.proto{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;max-width:440px;padding:18px 20px 18px 22px;border-radius:20px;border:1.5px solid rgba(255,250,247,.4);background:rgba(255,250,247,.07);color:#FFFAF7;text-decoration:none;transition:background .2s,border-color .2s}
-.proto:hover{background:rgba(255,250,247,.14);border-color:#f0b9cc}
+.end h2{font-size:clamp(36px,5vw,58px);max-width:16ch}
+.proto{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 32px;margin-top:28px;border-radius:999px;background:#f0b9cc;color:#2b1820;font-weight:700;font-size:17px;text-decoration:none;transition:transform .15s,background .2s}
+.proto:hover{transform:translateY(-1px);background:#FFFAF7}
 .proto:focus-visible{outline:3px solid #f0b9cc;outline-offset:3px}
-.proto b{display:block;font:600 22px/1.2 "Playfair Display",Georgia,serif}
-.proto small{display:block;margin-top:4px;font-size:15px;color:rgba(255,250,247,.75)}
-.proto .arr{flex:none;width:48px;height:48px;border-radius:50%;background:#f0b9cc;color:#2b1820;display:grid;place-items:center;font-size:22px;font-weight:700;transition:transform .2s}
-.proto:hover .arr{transform:translateX(3px)}
-.form{color:var(--ink)}
-.end .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
-.end h2{font-size:clamp(36px,5vw,58px);max-width:14ch}
-.perks{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:8px}
-.perks li{padding-left:28px;position:relative}
-.perks li::before{content:"";position:absolute;left:4px;top:7px;width:9px;height:5px;border-left:2px solid var(--plum);border-bottom:2px solid var(--plum);transform:rotate(-45deg)}
-.form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,30px);box-shadow:0 18px 40px -30px rgba(49,29,39,.5)}
-.form h3{font-size:24px;margin-bottom:16px}
-.fld{display:grid;gap:6px;margin-bottom:14px}
-.fld label{font-weight:700;font-size:15px}
-.fld input,.fld select{font:inherit;font-size:16px;min-height:48px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
-.fld input:focus,.fld select:focus{outline:none;border-color:var(--plum);box-shadow:0 0 0 3px color-mix(in srgb,var(--plum) 25%,transparent)}
-.fld input[aria-invalid=true]{border-color:#b3261e}
-.chk{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin:4px 0 18px;cursor:pointer}
-.chk input{width:20px;height:20px;margin-top:2px;accent-color:#782F48;flex:none}
-.form .btn{width:100%;cursor:pointer;font-family:inherit}
-.form .btn[disabled]{opacity:.6;cursor:wait}
-.msg{margin-top:12px;font-size:15px;min-height:1.5em}
-.msg.err{color:#b3261e}
-.done{text-align:left}
-.done b{display:block;font:600 24px/1.2 "Playfair Display",Georgia,serif;margin-bottom:8px}
-.done p{color:var(--mute)}
-.priv{font-size:13px;color:var(--mute);margin-top:12px}
-.alt{margin-top:22px;font-size:15px;color:var(--mute)}
-.alt a{color:var(--plum);font-weight:700}
-@media(max-width:860px){.end .wrap{grid-template-columns:minmax(0,1fr)}}
 footer{background:#2b1820;border-top:1px solid rgba(255,255,255,.12);padding:24px max(5vw,16px);font-size:14px;color:rgba(255,250,247,.7)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
 footer .logo b{color:#f0b9cc;font-size:30px}
 </style>
 <section class="band end" id="gabung">
   <div class="wrap">
-    <div>
-      <h2>Satu shade yang pas lebih hemat dari <em>dua</em> yang salah.</h2>
-      <p class="lead" style="margin-top:14px">Gabung uji coba dan bantu kami membentuk Senada.</p>
-      <a class="proto" href="https://www.figma.com/proto/yPETgNRKI7qvjfi2F4WHp4"><span><b>Coba prototype Senada</b><small>Klik alurnya dari isi profil sampai tulis review.</small></span><span class="arr" aria-hidden="true">&#8594;</span></a>
-    </div>
-    <div class="form" id="formBox">
-      <form id="wl" novalidate>
-        <h3>Gabung uji coba</h3>
-        <div class="fld"><label for="wl-email">Email</label><input id="wl-email" name="email" type="email" autocomplete="email" placeholder="nama@email.com" required></div>
-        <label class="chk" for="wl-sesi"><input id="wl-sesi" name="mau_sesi_uji" type="checkbox" value="ya" checked>Mau diundang ke sesi uji pengguna (30 menit)</label>
-        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-        <button class="btn solid" type="submit" id="wl-btn">Gabung uji coba</button>
-        <p class="msg" id="wl-msg" role="status" aria-live="polite"></p>
-        <p class="priv">Email hanya untuk undangan uji coba Senada.</p>
-      </form>
-    </div>
+    <h2><em>Kurang-kurangin</em> salah beli makeup.</h2>
+    <p class="lead">Gabung uji coba dan bantu kami membentuk Senada.</p>
+    <a class="proto" href="https://www.figma.com/proto/yPETgNRKI7qvjfi2F4WHp4">Coba Senada</a>
   </div>
 </section>
 <a class="fab" id="fab" href="#gabung">Gabung uji coba</a>
@@ -344,7 +207,6 @@ footer .logo b{color:#f0b9cc;font-size:30px}
 <footer>
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Senada, ke atas"><b aria-hidden="true">s.</b></a>
-    <span>Tugas besar PPD oleh Ghiza, Andharu, Zillan, dan Cia.</span>
   </div>
 </footer>
 
@@ -355,44 +217,11 @@ footer .logo b{color:#f0b9cc;font-size:30px}
   fan.innerHTML=shades.map((c,i)=>{const a=-62+i*15.5;return `<g transform="rotate(${a} 260 560)"><rect x="236" y="70" width="48" height="300" rx="24" fill="${c}"/><rect x="236" y="70" width="48" height="300" rx="24" fill="url(#gl)"/></g>`}).join('')+
   `<defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".08"/></linearGradient></defs>`;
 
-  const dots=document.getElementById('dots');
-  dots.innerHTML=[4,4,3,5].map((v,r)=>Array.from({length:5},(_,i)=>`<rect x="${44+i*44}" y="${72+r*13}" width="38" height="7" rx="3.5" fill="${i<v?'#782F48':'#F3EAE3'}"/>`).join('')).join('');
-
-  const asp=[['Ketahanan',4],['Coverage',3],['Oksidasi',4],['Creasing',5]];
-  document.getElementById('asp').innerHTML=asp.map(([n,v])=>`<div><span>${n}</span><span class="meter" role="img" aria-label="${n} ${v} dari 5">${Array.from({length:5},(_,i)=>`<i class="${i<v?'on':''}"></i>`).join('')}</span><em>${v}/5</em></div>`).join('');
-
-  const faq=[
-    ['Apakah Senada gratis?','Ya. Saat ini Senada masih tahap prototype.'],
-    ['Saya tidak tahu undertone saya. Bisa pakai?','Bisa. Hasil quiz undertone ditandai sebagai perkiraan.'],
-    ['Kenapa tidak ada skor persen?','Angka persen terlihat pasti padahal tidak. Kami tampilkan alasannya.'],
-    ['Bagaimana dengan review endorse?','Tetap tampil dengan label, tapi tidak masuk rekomendasi.']
-  ];
-
   const fab=document.getElementById('fab'),gab=document.getElementById('gabung');
   let formSeen=false;
   const upd=()=>fab.classList.toggle('show',window.scrollY>window.innerHeight*0.8&&!formSeen);
   if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{formSeen=es[0].isIntersecting;upd()},{threshold:0.15});io.observe(gab)}
   window.addEventListener('scroll',upd,{passive:true});upd();
-
-  /* Ganti dengan ID form Formspree kalian, contoh: 'xyzabcde' (dari https://formspree.io/f/xyzabcde) */
-  const FORMSPREE_ID='';
-  const wl=document.getElementById('wl'),em=document.getElementById('wl-email'),msg=document.getElementById('wl-msg'),btn=document.getElementById('wl-btn');
-  wl.addEventListener('submit',async e=>{
-    e.preventDefault();msg.className='msg';
-    if(!em.value.trim()||!em.checkValidity()){em.setAttribute('aria-invalid','true');msg.className='msg err';msg.textContent='Masukkan alamat email yang valid.';em.focus();return}
-    em.removeAttribute('aria-invalid');
-    if(!FORMSPREE_ID){msg.className='msg err';msg.textContent='Form belum terhubung. Isi FORMSPREE_ID di kode halaman.';return}
-    btn.disabled=true;btn.textContent='Mengirim...';
-    try{
-      const r=await fetch('https://formspree.io/f/'+FORMSPREE_ID,{method:'POST',body:new FormData(wl),headers:{Accept:'application/json'}});
-      if(!r.ok)throw new Error(r.status);
-      const box=document.getElementById('formBox');box.innerHTML='<div class="done" role="status"><b>Terima kasih, kamu sudah terdaftar.</b><p></p></div>';
-      box.querySelector('p').textContent='Kami akan mengirim undangan ke '+em.value.trim()+' saat sesi uji coba dibuka.';
-    }catch(err){msg.className='msg err';msg.textContent='Gagal mengirim. Cek koneksi lalu coba lagi.';btn.disabled=false;btn.textContent='Gabung uji coba'}
-  });
-  em.addEventListener('input',()=>{em.removeAttribute('aria-invalid');if(msg.classList.contains('err'))msg.textContent=''});
-
-  document.getElementById('faqL').innerHTML=faq.map(([q,a],i)=>`<details${i===0?' open':''}><summary>${q}</summary><p>${a}</p></details>`).join('');
 }
 </script>
 </body>
